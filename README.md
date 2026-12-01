@@ -77,3 +77,15 @@ Los resultados también se muestran en la página web.
 ## Objetivo
 
 Aplicar las características modernas de JavaScript y organizar el código mediante módulos, mostrando los resultados tanto en la consola como en la página web.
+
+## Observaciones
+
+- Se trabajó con módulos JavaScript independientes.
+- Se utilizó Live Server para ejecutar el proyecto.
+- Se verificaron los resultados en la consola y en la página web.
+
+## Conclusiones
+
+- Se aplicaron las características principales de JavaScript ES6+.
+- Se comprendió el uso de export e import.
+- Se practicó la organización y publicación de proyectos con Git y GitHub.
